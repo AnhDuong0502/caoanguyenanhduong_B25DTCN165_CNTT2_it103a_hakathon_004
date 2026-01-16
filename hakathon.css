@@ -1,0 +1,276 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body{
+    background-color: #faf8f3;
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+header{
+  background-color: rgb(86, 42, 42);
+  text-align: center;
+  padding: 80px 80px;
+  height: 350px;
+
+}
+header h1{
+  color: rgb(216, 168, 46);
+  font-size: 56px;
+  font-weight: bold;
+  
+}
+header p{
+  color: rgb(250, 239, 134);
+  font-size: 18px;
+  margin-top: 20px;
+}
+header a{
+  display: inline-block;
+  margin-top: 30px;
+  padding: 12px 24px;
+  background-color:rgb(223, 95, 21);
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 999px;
+}
+.container{
+  width: 1000px;
+  background-color: rgb(255, 227, 212);
+  border-radius: 12px;
+  border: 2px solid salmon;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 40px 20px;
+  margin-bottom: 40px;
+  margin-top: 40px;
+
+}
+.container:hover{
+  box-shadow: 0 4px 8px rgba(224, 95, 20, 0.7);
+  transform:  translateY(-5px);
+  transition: all 0.3s ease;
+}
+.container h1{
+ 
+  margin-bottom: 30px;
+  font-size: 32px;
+  color: #dd630c;
+}
+.container p{
+  font-size: 18px;
+  line-height: 1.6;
+  color: #333;
+}
+.inside{
+  height: 80px;
+  margin-top: 30px;
+  background: #ea9393;
+  padding: 30px 30px 30px 36px;
+  border-radius: 16px;
+  box-shadow: -6px 0 0 #da4c0a;
+}
+.under{
+  width: 1000px;
+  background-color: rgb(255, 227, 212);
+  border-radius: 12px;
+  border: 2px solid salmon;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 40px 20px;
+  margin-bottom: 40px;
+  margin-top: 40px;
+}
+.under:hover{
+  box-shadow: 0 4px 8px rgba(224, 95, 20, 0.7);
+  transform:   translateY(-5px);
+  transition: all 0.3s ease;
+}
+.under h1{
+ text-align: right;
+  margin-bottom: 30px;
+  font-size: 32px;
+  color: #dd630c;
+}
+.under p{
+  font-size: 18px;
+  line-height: 1.6;
+  color: #333;
+}
+.underinside{
+  height: 80px;
+  margin-top: 30px;
+  background: #ea9393;
+  padding: 30px 30px 30px 36px;
+  border-radius: 16px;
+  box-shadow: -6px 0 0 #da4c0a;
+}
+.table h1{
+  text-align: center;
+  margin-bottom: 30px;
+  font-size: 32px;
+  color: #9e4301;
+}
+table{ 
+  background-color: #f6d2b8;
+  border: 2px solid #e2652f;
+  border-radius: 12px;
+  margin: 0 auto;
+  text-align: left;
+  width: 1000px;
+  height: 400px;
+
+ 
+}
+table th, table td{
+  padding: 12px 15px;
+  border: 1px solid #ddd;
+
+}
+table tr:hover{
+  background-color: #f57932;
+}
+table th{
+  background-color: #e2652f;
+  color: white;
+}
+table .cost{
+  font-weight: bold;
+  color: #d9534f;
+}
+.undertable{
+  width: 1000px;
+  background-color: rgb(237, 110, 41);
+  border-radius: 12px;
+  border: 2px solid rgb(244, 63, 43);
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+  color: white;
+  font-size: 19px;
+  margin-bottom: 40px;
+  margin-top: 20px;
+  text-align: center;
+  opacity: 0.7;
+}
+form{
+  height: 600px;
+  width: 1000px;
+  background-color: rgb(255, 240, 233);
+  border-radius: 12px;
+  border: 3px solid rgb(255, 221, 189);
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 40px 20px;
+  margin-bottom: 40px;
+  margin-top: 40px;
+  position: relative;
+}
+form h1{
+  text-align: left;
+  margin-bottom: 20px;
+  font-size: 32px;
+  color: #dd630c;
+}form label{
+  font-size: 18px;
+  font-weight: bold;
+  color: #dd630c
+}
+form p{
+  font-size: 16px;
+  margin-bottom: 30px;
+  opacity: 0.5;
+}
+form input, form textarea{
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 20px;
+  border: 3px solid rgb(255, 221, 189);
+  border-radius: 12px;
+  font-size: 16px;
+  
+}
+form .submit{
+  background-color: rgb(223, 95, 21);
+  color: white;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 999px;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+  position: absolute;
+  bottom: 40px;
+  right: 20px;
+}
+form .submit:hover{
+  background-color: rgb(185, 78, 17);
+   transform:   scale(1.05);
+  transition: all 0.3s ease;
+}
+.contact{
+  width: 1000px;
+  background-color: rgb(255, 240, 233);
+  border-radius: 12px;
+  border: 3px solid rgb(255, 221, 189);
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 40px 20px;
+  margin-bottom: 40px;
+  margin-top: 40px;
+}
+.contact h1{
+  text-align: left;
+  margin-bottom: 30px;
+  font-size: 32px;
+  color: #dd630c;
+}
+.contact .outinfo{
+ font-size: 16px;
+  margin-bottom: 30px;
+  opacity: 0.5;
+}
+.contact .info{
+  font-size: 20px;
+  margin-bottom: 20px;
+  color: #333;
+  border-radius: 12px;
+  border: 3px solid rgb(255, 221, 189);
+  padding: 30px;
+  background-color: rgb(238, 195, 111);
+}
+.contact .info p{
+  margin-bottom: 10px;
+}
+.contact .info:hover{
+   transform:  translatex(5px);
+  transition: all 0.3s ease;
+}
+.contact .color{
+  display: flex;
+  color: #da4c0a;
+}
+
+footer{
+  background-color: rgb(132, 77, 77);
+  text-align: center;
+  padding: 20px 0;
+  color: rgb(250, 239, 134);
+  height: 100px;
+  padding-top: 30px;
+  
+}
+footer p{
+  margin-bottom: 10px;
+}
+
+
+/* .contact-box{
+  background: #f3f6f9;
+  padding: 30px 30px 30px 36px;
+  border-radius: 16px;
+  box-shadow: -6px 0 0 #0b5ed7;
+}  cái để làm cái xanh xanh ở đầu*/
